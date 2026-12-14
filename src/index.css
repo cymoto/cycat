@@ -26,6 +26,15 @@ body {
   padding: 64px 20px;
 }
 
+/* The motorcycle cat: full width on phones, capped on big screens. */
+.hero-cat {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: 0 0 24px;
+}
+
 .header h1 {
   margin: 0;
   font-size: clamp(36px, 6vw, 56px);

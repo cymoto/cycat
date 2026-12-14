@@ -6,6 +6,13 @@ export function App() {
   return (
     <main className="page">
       <header className="header">
+        <img
+          className="hero-cat"
+          src="/moto-cat.svg"
+          alt="Black cat sitting on a motorcycle"
+          width={600}
+          height={300}
+        />
         <h1>cycat.dev</h1>
         <p>My sites, all in one place.</p>
       </header>
