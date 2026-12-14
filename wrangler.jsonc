@@ -1,0 +1,10 @@
+// Cloudflare Worker that serves the built page in ./dist (static files only, no server code)
+{
+  "name": "cycat",
+  "compatibility_date": "2026-12-01",
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist" },
+  "routes": [
+    { "pattern": "cycat.dev", "custom_domain": true }
+  ]
+}
